@@ -100,14 +100,14 @@ function search(q) {
   const head = `<p class="res-count">${hits.length} نتيجة</p>`;
   const body = hits.slice(0, 300).map(it => {
     const e = it.e;
-    let matn = e.matn || '';
-    const nm = norm(matn);
-    const p = nm.indexOf(words[0]);
-    const snippet = matn.slice(Math.max(0, p - 40), Math.max(0, p) + 220);
+    const matn = e.matn || '';
+    const src = e.sharh || matn;
+    const p = norm(src).indexOf(words[0]);
+    const snippet = p >= 0 ? src.slice(Math.max(0, p - 60), p + 260) : src.slice(0, 200);
     return `<article class="entry" id="r-${e.id}">
       <div class="ref" style="border:0;padding:0;margin:0 0 4px"><span>${it.sec.title} ← ${it.bab.title}</span></div>
       <p class="matn">${matn.slice(0, 200)}</p>
-      <p class="sharh">${snippet !== matn.slice(0,200) ? '…' + snippet + '…' : ''}</p>
+      ${snippet ? `<p class="sharh">…${snippet}…</p>` : ''}
       <div class="ref"><a href="#${e.id}" data-goto="${it.bab.id}">اذهب إلى الباب</a>${refLine(e)}</div>
     </article>`;
   }).join('');
