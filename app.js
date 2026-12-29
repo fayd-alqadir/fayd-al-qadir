@@ -24,9 +24,16 @@ function refLine(e) {
   return parts.map(p => `<span>${p}</span>`).join('');
 }
 
+function hukmHTML(e) {
+  return e.hukm
+    ? `<p class="hukm"><span class="hl">ما ذكره المناوي في حاله</span> ${e.hukm}</p>`
+    : `<p class="hukm none">لم يحكم عليه المناوي</p>`;
+}
+
 function entryHTML(e) {
   return `<article class="entry" id="${e.id}">
     <p class="matn">${e.matn || ''}</p>
+    ${hukmHTML(e)}
     <p class="sharh">${e.sharh || ''}</p>
     <div class="ref">${refLine(e)}</div>
   </article>`;
@@ -107,6 +114,7 @@ function search(q) {
     return `<article class="entry" id="r-${e.id}">
       <div class="ref" style="border:0;padding:0;margin:0 0 4px"><span>${it.sec.title} ← ${it.bab.title}</span></div>
       <p class="matn">${matn.slice(0, 200)}</p>
+      ${hukmHTML(e)}
       ${snippet ? `<p class="sharh">…${snippet}…</p>` : ''}
       <div class="ref"><a href="#${e.id}" data-goto="${it.bab.id}">اذهب إلى الباب</a>${refLine(e)}</div>
     </article>`;
