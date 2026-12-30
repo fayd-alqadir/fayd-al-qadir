@@ -26,7 +26,7 @@ function refLine(e) {
 
 function hukmHTML(e) {
   const k = e.hukm_kind || '';
-  if (!e.hukm) return `<p class="hukm none">لم يحكم عليه المناوي</p>`;
+  if (!e.hukm) return `<p class="hukm none">لم يُستخرج له حكم بعد</p>`;
   if (k === 'unclear') {
     return `<p class="hukm quoted"><span class="hl">حكم منقول لا يُنسب للمناوي</span> ${e.hukm}</p>`;
   }
