@@ -36,11 +36,24 @@ function hukmHTML(e) {
   if (k === 'quoted:المطبوع') {
     return `<p class="hukm quoted"><span class="hl">المطبوع</span> ${e.hukm}</p>`;
   }
+  if (k === 'quoted:السيوطي (رمز المصنف)') {
+    return `<p class="hukm"><span class="hl">حكم السيوطي في الجامع الصغير</span> ${e.hukm}</p>`;
+  }
   if (k.indexOf('quoted:') === 0) {
     const who = k.slice(7);
     return `<p class="hukm quoted"><span class="hl">نقلًا عن ${who} — وليس حكمًا للمناوي</span> ${e.hukm}</p>`;
   }
   return `<p class="hukm"><span class="hl">ما ذكره المناوي في حاله</span> ${e.hukm}</p>`;
+}
+
+function manawiHTML(e) {
+  if (!e.manawi) return '';
+  const t = e.manawi;
+  let who = '';
+  const m = t.slice(0, 40).match(/^\s*قال\s+(المناوي|الهيثمي|الترمذي|ابن حجر|الذهبي|العراقي|المنذري|ابن الجوزي|الحاكم)/);
+  if (m) who = m[1];
+  const hl = who ? (who === 'المناوي' ? 'ما ذكره المناوي في حال الحديث' : `نقلًا عن ${who}`) : 'ما ذُكر في حال الحديث';
+  return `<p class="hukm quoted"><span class="hl">${hl}</span> ${t}</p>`;
 }
 
 
@@ -107,7 +120,7 @@ function commentaryHTML(e, sanani) {
 
 function entryHTML(e) {
   return `<article class="entry" id="${e.id}">
-    ${hukmHTML(e)}
+    ${hukmHTML(e)}${manawiHTML(e)}
     <p class="matn">${e.matn || ''}</p>
     ${e.takhrij ? `<p class="takh"><span class="hl">التخريج</span> ${e.takhrij}</p>` : ''}
     ${commentaryHTML(e, null)}
@@ -189,7 +202,7 @@ function search(q) {
     const snippet = p >= 0 ? src.slice(Math.max(0, p - 60), p + 260) : src.slice(0, 200);
     return `<article class="entry" id="r-${e.id}">
       <div class="ref" style="border:0;padding:0;margin:0 0 4px"><span>${it.sec.title} ← ${it.bab.title}</span></div>
-      ${hukmHTML(e)}
+      ${hukmHTML(e)}${manawiHTML(e)}
       <p class="matn">${matn.slice(0, 200)}</p>
       ${e.takhrij ? `<p class="takh"><span class="hl">التخريج</span> ${e.takhrij}</p>` : ''}
       ${snippet ? `<p class="sharh">…${snippet}…</p>` : ''}
@@ -241,7 +254,7 @@ function aslEntryHTML(r) {
     ? `<a class="bablink" href="#${r.bab.id}" data-goto="${r.bab.id}">بابه في ترتيب الفقه: ${r.bab.title}</a>`
     : `<span class="bablink" style="background:#fafafa;color:#8a8a8a">ليس داخل كتاب الطهارة المرتَّب بعد</span>`;
   return `<article class="aslentry" id="n${r.n}">
-    ${hukmHTML(r)}
+    ${hukmHTML(r)}${manawiHTML(r)}
     <p class="matn">${r.matn || ''}</p>
     ${r.takhrij ? `<p class="takh"><span class="hl">التخريج</span> ${r.takhrij}</p>` : ''}
     ${commentaryHTML(r, null)}
