@@ -56,6 +56,35 @@ async function sananiFor(n) {
   SAN_CACHE.set(n, d);
   return d;
 }
+/* المداخل ذات المفتاح الموضعي (رقم + «ب»): تُعرض بعد مضيفها في ترتيب المناوي الأصلي */
+async function compositesFor(recs) {
+  const out = new Map();
+  const chunks = new Set(recs.map(r => Math.ceil(Number(r.n) / SAN_CH)));
+  for (const c of chunks) {
+    if (!SAN_CHUNK.has(c)) {
+      try {
+        const r = await fetch(`sanani-${c}.json?v=12`);
+        SAN_CHUNK.set(c, r.ok ? await r.json() : {});
+      } catch (e) { SAN_CHUNK.set(c, {}); }
+    }
+    const d = SAN_CHUNK.get(c) || {};
+    for (const k of Object.keys(d)) {
+      if (k.slice(-1) === '\u0628') out.set(k.slice(0, -1), d[k]);
+    }
+  }
+  return out;
+}
+function compositeEntryHTML(key, e) {
+  return `<article class="aslentry" id="n${key}">
+    <p class="matn">${e.matn || ''}</p>
+    <div class="cpanel" style="margin-top:8px">
+      <p class="src">التنوير شرح الجامع الصغير للصنعاني — رقم ${e.tn} — ج${e.vol} ص${e.page}</p>
+      ${e.gap_note ? `<p class="snote">${e.gap_note}</p>` : ''}
+      <div class="cbody">${e.sharh || ''}</div>
+    </div>
+    <div class="ref"><span>التنوير رقم ${e.tn} — ج${e.vol} ص${e.page} — دار السلام</span></div>
+  </article>`;
+}
 function commentaryHTML(e, sanani) {
   MUNAAWI.set(e.n, e.sharh || '');
   const has = !!sanani;
@@ -218,10 +247,11 @@ function aslEntryHTML(r) {
 async function showAslVol(v, focusN) {
   setTab('asl');
   const recs = await aslVol(v);
+  const comps = await compositesFor(recs);
   $('#home').hidden = true; $('#results').hidden = true; $('#content').hidden = false;
   $('#content').innerHTML = `<div class="sec-title">الجزء ${v}</div>` +
     `<p class="lead">${recs.length} حديثًا — اضغط رقم الحديث في ترتيب الأبواب للوصول إلى هنا.</p>` +
-    recs.map(aslEntryHTML).join('');
+    recs.map(r => aslEntryHTML(r) + (comps.has(String(r.n)) ? compositeEntryHTML(String(r.n) + '\u0628', comps.get(String(r.n))) : '')).join('');
   if (focusN) {
     const el = document.getElementById('n' + focusN);
     if (el) { el.scrollIntoView({ block: 'start' }); el.style.background = '#fffbe9'; }
