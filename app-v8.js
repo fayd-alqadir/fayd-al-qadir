@@ -48,7 +48,7 @@ async function sananiFor(n) {
   const c = Math.ceil(n / SAN_CH);
   if (!SAN_CHUNK.has(c)) {
     try {
-      const r = await fetch(`sanani-${c}.json?v=6`);
+      const r = await fetch(`sanani-${c}.json?v=7`);
       SAN_CHUNK.set(c, r.ok ? await r.json() : {});
     } catch (e) { SAN_CHUNK.set(c, {}); }
   }
