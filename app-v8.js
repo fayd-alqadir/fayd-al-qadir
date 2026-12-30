@@ -33,6 +33,9 @@ function hukmHTML(e) {
   if (k === 'unclear') {
     return `<p class="hukm quoted"><span class="hl">حكم منقول لا يُنسب للمناوي</span> ${e.hukm}</p>`;
   }
+  if (k === 'quoted:المطبوع') {
+    return `<p class="hukm quoted"><span class="hl">المطبوع</span> ${e.hukm}</p>`;
+  }
   if (k.indexOf('quoted:') === 0) {
     const who = k.slice(7);
     return `<p class="hukm quoted"><span class="hl">نقلًا عن ${who} — وليس حكمًا للمناوي</span> ${e.hukm}</p>`;
