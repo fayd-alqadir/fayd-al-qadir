@@ -1,12 +1,15 @@
 /* فيض القدير — service worker
-   VERSION يتغيّر مع كل نشر: تغييره يمسح الكاش القديم ويجيب الجديد. */
-const VERSION = 'v1';
+   VERSION يتغيّر مع كل نشر: تغييره يمسح الكاش القديم ويجيب الجديد.
+   السياسة: الشبكة أولًا لكل طلب، والكاش بديل عند انقطاع النت.
+   كده أي نشر جديد يبان فورًا، والموقع يفتح من غير نت بعد أول زيارة. */
+const VERSION = 'v3';
 const CACHE = 'fayd-' + VERSION;
 const CORE = [
   './',
   './index.html',
   './styles-v5.css',
   './pwa.js',
+  './app-v8.js',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png',
@@ -37,28 +40,20 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  // التنقل بين الصفحات: الشبكة أولًا حتى يظهر أي نشر جديد، والكاش لو مفيش نت
-  if (req.mode === 'navigate') {
-    e.respondWith((async () => {
-      try {
-        const fresh = await fetch(req);
-        const c = await caches.open(CACHE);
-        c.put('./index.html', fresh.clone()).catch(() => {});
-        return fresh;
-      } catch (_) {
-        return (await caches.match(req)) || (await caches.match('./index.html')) || Response.error();
-      }
-    })());
-    return;
-  }
-
-  // الملفات: قدّم من الكاش فورًا وحدّثه في الخلفية (stale-while-revalidate)
   e.respondWith((async () => {
-    const cached = await caches.match(req);
-    const network = fetch(req).then(res => {
-      if (res && res.ok) caches.open(CACHE).then(c => c.put(req, res.clone())).catch(() => {});
-      return res;
-    }).catch(() => null);
-    return cached || (await network) || Response.error();
+    const cache = await caches.open(CACHE);
+    try {
+      const fresh = await fetch(req);
+      if (fresh && fresh.ok) cache.put(req, fresh.clone()).catch(() => {});
+      return fresh;
+    } catch (_) {
+      const hit = await cache.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+      if (req.mode === 'navigate') {
+        const idx = await cache.match('./index.html');
+        if (idx) return idx;
+      }
+      return new Response('', { status: 504, statusText: 'offline' });
+    }
   })());
 });
