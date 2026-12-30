@@ -2,7 +2,7 @@
    VERSION يتغيّر مع كل نشر: تغييره يمسح الكاش القديم ويجيب الجديد.
    السياسة: الشبكة أولًا لكل طلب، والكاش بديل عند انقطاع النت.
    كده أي نشر جديد يبان فورًا، والموقع يفتح من غير نت بعد أول زيارة. */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = 'fayd-' + VERSION;
 const CORE = [
   './',
@@ -31,8 +31,22 @@ self.addEventListener('activate', e => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(k => k !== CACHE && k.startsWith('fayd-')).map(k => caches.delete(k)));
     await self.clients.claim();
+    warm();
   })());
 });
+
+/* تحميل بيانات كتب الفقه في الخلفية بعد التثبيت حتى تعمل من غير نت */
+async function warm() {
+  try {
+    const res = await fetch('kitabs-v4.json', { cache: 'reload' });
+    if (!res.ok) return;
+    const list = await res.json();
+    const c = await caches.open(CACHE);
+    for (const k of list) {
+      if (k && k.file) await c.add(new Request(k.file, { cache: 'reload' })).catch(() => {});
+    }
+  } catch (_) {}
+}
 
 self.addEventListener('fetch', e => {
   const req = e.request;
