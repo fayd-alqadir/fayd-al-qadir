@@ -48,7 +48,7 @@ async function sananiFor(n) {
   const c = Math.ceil(n / SAN_CH);
   if (!SAN_CHUNK.has(c)) {
     try {
-      const r = await fetch(`sanani-${c}.json?v=2`);
+      const r = await fetch(`sanani-${c}.json?v=12`);
       SAN_CHUNK.set(c, r.ok ? await r.json() : {});
     } catch (e) { SAN_CHUNK.set(c, {}); }
   }
@@ -250,6 +250,7 @@ document.body.addEventListener('click', async (ev) => {
   if (b.dataset.panel === 'm') {
     src.textContent = `فيض القدير للمناوي — ج${tabs.dataset.mvol} ص${tabs.dataset.mpage}`;
     body.textContent = MUNAAWI.get(n) || '';
+    const _on = panel.querySelector('.snote'); if (_on) _on.remove();
     return;
   }
   body.textContent = 'جارٍ تحميل شرح الصنعاني…';
@@ -259,8 +260,13 @@ document.body.addEventListener('click', async (ev) => {
     body.textContent = 'لا يوجد شرح الصنعاني لهذا الحديث في النسخة المرقّمة.';
     return;
   }
-  src.textContent = `التنوير شرح الجامع الصغير للصنعاني — ج${sn.vol} ص${sn.page}`;
+  src.textContent = `التنوير شرح الجامع الصغير للصنعاني — رقم ${sn.tn} — ج${sn.vol} ص${sn.page}`;
   body.textContent = sn.sharh || '';
+  let nt = panel.querySelector('.snote');
+  if (sn.gap_note) {
+    if (!nt) { nt = document.createElement('p'); nt.className = 'snote'; body.before(nt); }
+    nt.textContent = sn.gap_note;
+  } else if (nt) { nt.remove(); }
 });
 
 async function boot() {
