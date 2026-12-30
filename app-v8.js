@@ -259,7 +259,7 @@ document.body.addEventListener('click', async (ev) => {
     body.textContent = 'لا يوجد شرح الصنعاني لهذا الحديث في النسخة المرقّمة.';
     return;
   }
-  src.textContent = `التنوير شرح الجامع الصغير للصنعاني — ج${sn.vol} ص${sn.page}`;
+  src.textContent = `التنوير شرح الجامع الصغير للصنعاني — رقم ${sn.tn} — ج${sn.vol} ص${sn.page}`;
   body.textContent = sn.sharh || '';
 });
 
