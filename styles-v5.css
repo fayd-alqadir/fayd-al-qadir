@@ -101,3 +101,5 @@ a.num{color:var(--accent); text-decoration:none; border-bottom:1px dotted var(--
 .cpanel{background:#fff; border:1px solid var(--line); border-radius:0 0 12px 12px; padding:12px 14px}
 .cpanel .src{font-size:12.5px; color:var(--muted); margin:0 0 8px}
 .cpanel .cbody{font-size:16.5px; line-height:1.95; white-space:pre-wrap}
+
+.cpanel .snote{font-size:13.5px; color:#6b5a1e; background:#fdf8e3; border-right:3px solid #d9c46a; padding:5px 9px; margin:0 0 8px; border-radius:4px}
