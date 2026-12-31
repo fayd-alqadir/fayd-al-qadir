@@ -8807,7 +8807,8 @@
   "manawi": "سكت عليه فأوهم أنه لا علة فيه وليس كذلك قال الهيثمي: فيه إبراهيم بن حبان قال ابن عدي: أحاديثه موضوعة وقال المنذري: رواه في الأوسط هكذا مرفوعا ووقفه في الكبير على ابن مسعود بإسناد حسن وهو الأشبه ⦗٢٣٧⦘.",
   "matn_short": "(تخللوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6568/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6568/",
+  "takhrij": "(طس) عن ابن مسعود."
  },
  {
   "n": 3268,
@@ -8901,7 +8902,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(تداركوا الهموم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6582/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6582/",
+  "takhrij": "(فر) عن أبي هريرة."
  },
  {
   "n": 3275,
@@ -8926,7 +8928,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(تذهب الأرض كلها يوم القيامة إلا المساجد فإنها ينضم بعضها إلى بعض)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6586/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6586/",
+  "takhrij": "(طس عد) عن ابن عباس."
  },
  {
   "n": 3277,
@@ -9895,7 +9898,8 @@
   "manawi": "وفيه سعد بن سنان أورده الذهبي في الضعفاء وقال: ضعفوه وفي الميزان: أحاديثه واهية وقال النسائي: منكر الحديث ثم ساق له مما أنكر عليه هذا الخبر وقال المنذري: رواته ثقات إلا سعد بن سنان قال الهيثمي: رجاله رجال الصحيح غير أن ابن سنان لم يسمع من أنس.",
   "matn_short": "(تقبلوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6734/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6734/",
+  "takhrij": "(ك هب) عن أنس."
  },
  {
   "n": 3351,
@@ -9986,7 +9990,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(تكون)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6748/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6748/",
+  "takhrij": "(طب) عن معاوية."
  },
  {
   "n": 3358,
