@@ -4564,7 +4564,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أيما)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5913/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5913/",
+  "takhrij": "(حم م د ن) عن أبي هريرة."
  },
  {
   "n": 2942,
@@ -4849,7 +4850,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أيما)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5955/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5955/",
+  "takhrij": "(حم د ت ك) عن عائشة."
  },
  {
   "n": 2963,
@@ -5595,7 +5597,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أي)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6069/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6069/",
+  "takhrij": "(ابن أبي الدنيا في كتاب الإخوان) عن أنس."
  },
  {
   "n": 3019,
@@ -5608,7 +5611,8 @@
   "matn_short": "(أي)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/6071/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6070/ — المطبوع ص162 بلا رمز، والرمز (ح) ثابت في الجامع الصغير كما في النص الرقمي، وطابقت المتن لا الرقم"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6070/ — المطبوع ص162 بلا رمز، والرمز (ح) ثابت في الجامع الصغير كما في النص الرقمي، وطابقت المتن لا الرقم",
+  "takhrij": "(ابن أبي الدنيا في كتاب الإخوان) عن أنس."
  },
  {
   "n": 3020,
@@ -5660,7 +5664,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الآخذ)",
   "matn_source": "المطبوع",
-  "matn_note": "متن كامل من المطبوع ص165"
+  "matn_note": "متن كامل من المطبوع ص165",
+  "takhrij": "(فر) عن علي."
  },
  {
   "n": 3024,
@@ -5683,7 +5688,8 @@
   "manawi": " الخفاجي العقيلي وفيه عمرو بن إسماعيل بن مجالد أورده الذهبي في الضعفاء وقال: قال النسائي والدارقطني متروك عن يعلى بن الأشدق قال البخاري وغيره لا يكتب حديثه",
   "matn_short": "(الآمر)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6083/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6083/",
+  "takhrij": "يعقوب بن سفيان في مشيخته، (فر) عن عبد الله بن جراد."
  },
  {
   "n": 3026,
@@ -5716,7 +5722,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الآن قد بردت عليه جلده)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6089/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6089/",
+  "takhrij": "(حم قط ك) عن جابر."
  },
  {
   "n": 3029,
@@ -5865,7 +5872,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الإثمد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6113/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6113/",
+  "takhrij": "(تخ) عن معبد بن هودة."
  },
  {
   "n": 3041,
@@ -5932,7 +5940,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الأذان)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6123/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6123/",
+  "takhrij": "(ن) عن أبي محذور."
  },
  {
   "n": 3046,
@@ -5956,7 +5965,8 @@
   "manawi": " بن الخطاب قال الهيثمي: فيه سعد بن سنان الشامي وهو ضعيف جدا ونقل عن بعضهم توثيقه ولم يصح وقال غيره: وفيه سعيد بن سنان عن أبي الزاهرية قال الذهبي ف",
   "matn_short": "(الارتداء)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6127/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6127/",
+  "takhrij": "(طب) عن ابن عمر."
  },
  {
   "n": 3048,
