@@ -12431,7 +12431,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاثة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7110/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7110/",
+  "takhrij": "(حم م ٤) عن أبي ذر."
  },
  {
   "n": 3539,
@@ -12561,7 +12562,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاثة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7130/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7130/",
+  "takhrij": "(حم ق ت ن هـ) عن أبي موسى."
  },
  {
   "n": 3549,
@@ -12625,7 +12627,9 @@
   "manawi": "قال الهيثمي: وفيه عمر بن عبد الله بن يعلى وهو ضعيف",
   "matn_short": "(ثلاثة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7140/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7140/",
+  "takhrij": "(طب) عن يعل بن مرة.",
+  "takhrij_note": "اسم الصحابي في المطبوع ص336 «يعل بن مرة» بلا ألف مقصورة (نقص طباعي)، والصيغة المعروفة للاسم «يعلى بن مرة»؛ أُثبت ما في المطبوع."
  },
  {
   "n": 3554,
@@ -12689,7 +12693,8 @@
   "matn_short": "(ثلاثون)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7150/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7150/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص337 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7150/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص337 بلا رمز",
+  "takhrij": "يعقوب بن سفيان في تاريخه عن معاذ."
  },
  {
   "n": 3559,
@@ -12701,7 +12706,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثمانية)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7152/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7152/",
+  "takhrij": "أبو الشيخ في التوبيخ، وابن عساكر عن الوضين بن عطاء مرسلًا."
  },
  {
   "n": 3560,
@@ -12777,7 +12783,8 @@
   "manawi": "قال في الأذكار: إسناده صحيح لكن قال الصدر المناوي ﵁: فيه موسى بن يعقوب الزمعي روى له أصحاب السنن قال النسائي: ليس بقوي",
   "matn_short": "(ثنتان)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7164/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7164/",
+  "takhrij": "(د حب ك) عن سهل ابن سعد."
  },
  {
   "n": 3566,
@@ -12815,7 +12822,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الثلث)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7170/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7170/",
+  "takhrij": "(حم ق ن هـ) عن ابن عباس."
  },
  {
   "n": 3569,
@@ -12827,7 +12835,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الثلث)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7172/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7172/",
+  "takhrij": "(حم ق ٤) عن سعد."
  },
  {
   "n": 3570,
@@ -12920,7 +12929,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(جالسوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7188/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7188/",
+  "takhrij": "(طب) عن أبي جحيفة."
  },
  {
   "n": 3578,
@@ -12933,7 +12943,8 @@
   "manawi": "بن مالك قال الحاكم: على شرط مسلم وأقره الذهبي وقال في الرياض بعد عزوه لأبي داود: إسناد صحيح",
   "matn_short": "(جاهدوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7190/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7190/",
+  "takhrij": "(حم د ن حب ك) عن أنس."
  },
  {
   "n": 3579,
@@ -13041,7 +13052,8 @@
   "matn_short": "(جزوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7206/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7206/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص346 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7206/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص346 بلا رمز",
+  "takhrij": "(م) عن أبي هريرة."
  },
  {
   "n": 3587,
@@ -13216,7 +13228,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(جنات الفردوس أربع جنات)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7234/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7234/",
+  "takhrij": "(حم طب) عن أبي موسى."
  },
  {
   "n": 3601,
