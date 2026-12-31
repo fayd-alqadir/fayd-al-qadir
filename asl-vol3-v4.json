@@ -11413,7 +11413,8 @@
   "matn_short": "(ثلاث)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/6960/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6960/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص303 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6960/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص303 بلا رمز",
+  "takhrij": "(هـ) وابن عساكر عن صهيب."
  },
  {
   "n": 3464,
@@ -11425,7 +11426,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6962/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6962/",
+  "takhrij": "(ن) عن أنس."
  },
  {
   "n": 3465,
@@ -11463,7 +11465,8 @@
   "hukm": "«رمز المصنف لحسنه» — أي حكم السيوطي في الجامع الصغير: حسن",
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث لن تزلن في أمتي التفاخر بالأحساب)",
-  "matn_source": "مستخرج من شرح المناوي"
+  "matn_source": "مستخرج من شرح المناوي",
+  "takhrij": "(ع) عن أنس."
  },
  {
   "n": 3468,
@@ -11569,7 +11572,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6984/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6984/",
+  "takhrij": "(م د ن) عن أبي قتادة."
  },
  {
   "n": 3476,
@@ -11649,7 +11653,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6996/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6996/",
+  "takhrij": "(د ت) عن ثوبان."
  },
  {
   "n": 3482,
@@ -11756,7 +11761,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث يدركن بهن)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7012/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7012/",
+  "takhrij": "أبو الشيخ عن عمران بن حصين."
  },
  {
   "n": 3490,
@@ -11795,7 +11801,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث أصوات يباهي الله بهن الملائكة الأذان)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7018/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7018/",
+  "takhrij": "ابن النجار (فر) عن جابر."
  },
  {
   "n": 3493,
@@ -11834,7 +11841,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث تحت العرش يوم القيامة القرآن له ظهر وبطن يحاج العباد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7024/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7024/",
+  "takhrij": "الحاكم ومحمد بن نصر عن عبد الرحمن بن عوف."
  },
  {
   "n": 3496,
@@ -11846,7 +11854,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ثلاث تستجاب دعوتهم الوالد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7026/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7026/",
+  "takhrij": "(حم طب) عن عقبة بن عامر."
  },
  {
   "n": 3497,
