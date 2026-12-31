@@ -13357,7 +13357,8 @@
   "manawi": "بن الخطاب قال الذهبي: علي عن علي ضعفاء اه وقال المناوي: فيه علي بن سالم مجهول وقال البخاري: لا يتابع على حديثه اه وقال ابن حجر: سنده ضعيف وفي الميزان علي بن سالم بصري قال البخاري: لا يتابع على حديثه ثم أورد له هذا الخبر قال أعني في الميزان وماله غيره.",
   "matn_short": "(الجالب)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7254/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7254/",
+  "takhrij": "(هـ) عن عمر."
  },
  {
   "n": 3611,
@@ -13416,7 +13417,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجراد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7264/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7264/",
+  "takhrij": "(هـ) عن أنس وجابر معًا."
  },
  {
   "n": 3616,
@@ -13439,7 +13441,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجرس)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7268/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7268/",
+  "takhrij": "(حم م د) عن أبي هريرة."
  },
  {
   "n": 3618,
@@ -13452,7 +13455,8 @@
   "matn_short": "(الجزور)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7270/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7270/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص355 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7270/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص355 بلا رمز",
+  "takhrij": "رواه الطحاوي عن أنس."
  },
  {
   "n": 3619,
@@ -13589,7 +13593,8 @@
   "manawi": "بن العاص قال عبد الحق: الصحيح وقفه وقال ابن القطان: فيه أبو سلمة بن نبيه مجهول وعبد الله بن هارون مجهول وفي الميزان أبو سلمة بن نبيه نكرة تفرد",
   "matn_short": "(الجمعة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7292/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7292/",
+  "takhrij": "(د) عن ابن عمرو."
  },
  {
   "n": 3630,
@@ -13726,7 +13731,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجنة مئة درجة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7314/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7314/",
+  "takhrij": "ابن مردويه عن أبي هريرة."
  },
  {
   "n": 3641,
@@ -13738,7 +13744,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجنة مئة درجة ولو أن العالمين اجتمعوا في إحداهن لوسعتهم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7316/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7316/",
+  "takhrij": "(حم ع) عن أبي سعيد."
  },
  {
   "n": 3642,
@@ -13785,7 +13792,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجنة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7324/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7324/",
+  "takhrij": "(طس) عن أبي هريرة."
  },
  {
   "n": 3646,
@@ -13797,7 +13805,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجنة مئة درجة ما بين كل درجتين مسيرة خمس مئة عام)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7326/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7326/",
+  "takhrij": "(طس) عن أبي هريرة."
  },
  {
   "n": 3647,
@@ -13905,7 +13914,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الجلاوزة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7344/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7344/",
+  "takhrij": "(ن) عن ابن عمرو."
  },
  {
   "n": 3656,
@@ -13918,7 +13928,8 @@
   "manawi": "وقال بعضهم: له طرق متصلة ومرسلة وكلها لا تخلو عن مقال ورواه الطبراني باللفظ المزبور عن شيخه عبد الله ب",
   "matn_short": "(الجيران)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7346/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7346/",
+  "takhrij": "البزار وأبو الشيخ في الثواب (حل) عن جابر."
  },
  {
   "n": 3657,
@@ -13930,7 +13941,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(حافظ)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7348/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7348/",
+  "takhrij": "(د ك هق) عن فضالة الليثي."
  },
  {
   "n": 3658,
