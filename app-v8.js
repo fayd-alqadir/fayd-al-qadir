@@ -230,10 +230,33 @@ async function aslWhere() {
 }
 async function aslVol(v) {
   if (!ASL.cache.has(v)) {
-    const r = await fetch(`asl-vol${v}-v4.json`);
-    ASL.cache.set(v, await r.json());
+    let recs = null;
+    try {
+      const r = await fetch(`asl-idx-vol${v}.json`);
+      if (r.ok) recs = await r.json();
+    } catch (e) { recs = null; }
+    if (!recs) {
+      const r2 = await fetch(`asl-vol${v}-v4.json`);
+      recs = await r2.json();
+    }
+    ASL.cache.set(v, recs);
   }
   return ASL.cache.get(v);
+}
+
+/* شرح المناوي يُحمَّل عند فتح الحديث فقط (ملف لكل جزء) */
+const ASL_SHARH = new Map();
+async function sharhFor(n, v) {
+  if (MUNAAWI.get(n)) return MUNAAWI.get(n);
+  if (!ASL_SHARH.has(v)) {
+    try {
+      const r = await fetch(`asl-sharh-vol${v}.json`);
+      ASL_SHARH.set(v, r.ok ? await r.json() : {});
+    } catch (e) { ASL_SHARH.set(v, {}); }
+  }
+  const s = ASL_SHARH.get(v)[String(n)] || '';
+  MUNAAWI.set(n, s);
+  return s;
 }
 
 function setTab(which) {
@@ -266,14 +289,47 @@ function aslEntryHTML(r) {
   </article>`;
 }
 
+const ASL_PAGE = 50;
+let ASL_VIEW = null;
+function appendAslChunk() {
+  if (!ASL_VIEW) return;
+  const wrap = document.getElementById('asl-list');
+  if (!wrap) return;
+  const recs = ASL_VIEW.recs, comps = ASL_VIEW.comps;
+  const end = Math.min(ASL_VIEW.i + ASL_PAGE, recs.length);
+  let h = '';
+  for (let k = ASL_VIEW.i; k < end; k++) {
+    const r = recs[k];
+    h += aslEntryHTML(r) + (comps.has(String(r.n)) ? compositeEntryHTML(String(r.n) + '\u0628', comps.get(String(r.n))) : '');
+  }
+  wrap.insertAdjacentHTML('beforeend', h);
+  ASL_VIEW.i = end;
+  const more = document.getElementById('asl-more');
+  if (more) more.textContent = end >= recs.length ? '— انتهى الجزء —' : `جارٍ تحميل بقية الأحاديث (${end}/${recs.length})…`;
+}
 async function showAslVol(v, focusN) {
   setTab('asl');
   const recs = await aslVol(v);
   const comps = await compositesFor(recs);
+  ASL_VIEW = { recs: recs, comps: comps, i: 0, vol: v };
   $('#home').hidden = true; $('#results').hidden = true; $('#content').hidden = false;
   $('#content').innerHTML = `<div class="sec-title">الجزء ${v}</div>` +
-    `<p class="lead">${recs.length} حديثًا — اضغط رقم الحديث في ترتيب الأبواب للوصول إلى هنا.</p>` +
-    recs.map(r => aslEntryHTML(r) + (comps.has(String(r.n)) ? compositeEntryHTML(String(r.n) + '\u0628', comps.get(String(r.n))) : '')).join('');
+    `<p class="lead">${recs.length} حديثًا — تُعرض خمسون في المرة، وتزيد كلما نزلت.</p>` +
+    `<div id="asl-list"></div><div id="asl-more" class="small"></div>`;
+  let start = 0;
+  if (focusN) {
+    const k = recs.findIndex(function (r) { return String(r.n) === String(focusN); });
+    if (k >= 0) start = Math.floor(k / ASL_PAGE) * ASL_PAGE;
+  }
+  ASL_VIEW.i = start;
+  appendAslChunk();
+  const more = document.getElementById('asl-more');
+  if (more && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(function (es) {
+      if (es.some(function (e) { return e.isIntersecting; })) appendAslChunk();
+    }, { rootMargin: '700px' });
+    io.observe(more);
+  }
   if (focusN) {
     const el = document.getElementById('n' + focusN);
     if (el) { el.scrollIntoView({ block: 'start' }); el.style.background = '#fffbe9'; }
@@ -301,8 +357,11 @@ document.body.addEventListener('click', async (ev) => {
   const n = Number(tabs.dataset.n);
   if (b.dataset.panel === 'm') {
     src.textContent = `فيض القدير للمناوي — ج${tabs.dataset.mvol} ص${tabs.dataset.mpage}`;
-    body.textContent = MUNAAWI.get(n) || '';
     const _on = panel.querySelector('.snote'); if (_on) _on.remove();
+    if (MUNAAWI.get(n)) { body.textContent = MUNAAWI.get(n); return; }
+    body.textContent = 'جارٍ تحميل الشرح…';
+    const txt = await sharhFor(n, tabs.dataset.mvol);
+    body.textContent = txt || 'الشرح غير متاح لهذا الحديث.';
     return;
   }
   body.textContent = 'جارٍ تحميل شرح الصنعاني…';
