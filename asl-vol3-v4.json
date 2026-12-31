@@ -16450,7 +16450,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحمام (١)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7734/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7734/",
+  "takhrij": "(ك) عن عائشة."
  },
  {
   "n": 3851,
@@ -16487,7 +16488,8 @@
   "matn_short": "(الحواميم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7740/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7740/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص422 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7740/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص422 بلا رمز",
+  "takhrij": "(هب) عن الخليل بن مرة مرسلا."
  },
  {
   "n": 3854,
@@ -16524,7 +16526,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحلال)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7746/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7746/",
+  "takhrij": "(ق) عن النعمان بن بشير."
  },
  {
   "n": 3857,
@@ -16563,7 +16566,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحياء)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7752/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7752/",
+  "takhrij": "(م ت) عن ابن عمر."
  },
  {
   "n": 3860,
@@ -16837,7 +16841,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(خدمتك)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7796/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7796/",
+  "takhrij": "(فر) عن ابن عمر."
  },
  {
   "n": 3882,
@@ -16850,7 +16855,8 @@
   "matn_short": "(خديجة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7798/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7798/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص431 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7798/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص431 بلا رمز",
+  "takhrij": "(ك) عن حذيفة."
  },
  {
   "n": 3883,
@@ -16864,7 +16870,8 @@
   "matn_short": "(خديجة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7800/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7800/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص432 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7800/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص432 بلا رمز",
+  "takhrij": "الحارث عن عروة مرسلا."
  },
  {
   "n": 3884,
@@ -17034,7 +17041,8 @@
   "matn_short": "(خذوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7826/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7825/ — المطبوع ص435 بلا رمز، والرمز (ض) ثابت في الجامع الصغير كما في النص الرقمي، وطابقت المتن لا الرقم"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7825/ — المطبوع ص435 بلا رمز، والرمز (ض) ثابت في الجامع الصغير كما في النص الرقمي، وطابقت المتن لا الرقم",
+  "takhrij": "أبو عبيد في الغريب والخرائطي في اعتلال القلوب عن الشعبي مرسلا."
  },
  {
   "n": 3897,
@@ -17046,7 +17054,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(خذوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7828/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7828/",
+  "takhrij": "(طب) عن جارية بن ظفر."
  },
  {
   "n": 3898,
@@ -17071,7 +17080,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(خذي)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7832/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7832/",
+  "takhrij": "(ق ن) عن عائشة."
  },
  {
   "n": 3900,
@@ -17083,7 +17093,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(خذي)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7834/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7834/",
+  "takhrij": "(ق د ن هـ) عن عائشة."
  },
  {
   "n": 3901,
@@ -17126,7 +17137,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(خرجت)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7842/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7842/",
+  "takhrij": "الطيالسي عن عبادة بن الصامت."
  },
  {
   "n": 3905,
