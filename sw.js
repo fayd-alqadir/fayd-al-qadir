@@ -2,13 +2,14 @@
    VERSION يتغيّر مع كل نشر: تغييره يمسح الكاش القديم ويجيب الجديد.
    السياسة: الشبكة أولًا لكل طلب، والكاش بديل عند انقطاع النت.
    كده أي نشر جديد يبان فورًا، والموقع يفتح من غير نت بعد أول زيارة. */
-const VERSION = 'v6';
+const VERSION = 'v8';
 const CACHE = 'fayd-' + VERSION;
 const CORE = [
   './',
   './index.html',
   './styles-v5.css',
   './pwa.js',
+  './symbols.js',
   './app-v10.js',
   './manifest.webmanifest',
   './icon-192.png',
