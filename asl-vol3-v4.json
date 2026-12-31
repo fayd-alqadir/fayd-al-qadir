@@ -15994,7 +15994,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحريص)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7662/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7662/",
+  "takhrij": "(طب) عن واثلة."
  },
  {
   "n": 3815,
@@ -16006,7 +16007,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحزم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7664/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7664/",
+  "takhrij": "أبو الشيخ في الثواب عن علي، والقضاعي عن عبد الرحمن بن عائذ."
  },
  {
   "n": 3816,
@@ -16030,7 +16032,8 @@
   "manawi": "قال الحافظ العراقي: سنده ضعيف وقال البخاري: لا يصح لكنه في تاريخ بغداد بسند حسن اه",
   "matn_short": "(الحسد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7668/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7668/",
+  "takhrij": "(هـ) عن أنس."
  },
  {
   "n": 3818,
@@ -16054,7 +16057,8 @@
   "hukm": "«رمز المصنف لصحته» — أي حكم السيوطي في الجامع الصغير: صحيح",
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحسد)",
-  "matn_source": "مستخرج من شرح المناوي"
+  "matn_source": "مستخرج من شرح المناوي",
+  "takhrij": "(فر) عن معاوية بن حيدة."
  },
  {
   "n": 3820,
@@ -16154,7 +16158,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحكمة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7688/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7688/",
+  "takhrij": "(عد حل) عن أنس."
  },
  {
   "n": 3828,
@@ -16190,7 +16195,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحلف)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7694/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7694/",
+  "takhrij": "(ق د ن) عن أبي هريرة."
  },
  {
   "n": 3831,
@@ -16204,7 +16210,8 @@
   "matn_short": "(الحليم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/7696/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7696/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص417 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/7696/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص417 بلا رمز",
+  "takhrij": "(خط) عن أنس."
  },
  {
   "n": 3832,
@@ -16254,7 +16261,8 @@
   "manawi": "بن العاص قال المصنف في شرح التقريب: رواه الخطابي في غريبه والديلمي في الفردوس بسند رجاله ثقات لكنه منقطع وفي حاشية القاضي منقطع بين قتادة وابن عمرو",
   "matn_short": "(الحمد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7704/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7704/",
+  "takhrij": "(عب هب) عن ابن عمرو."
  },
  {
   "n": 3836,
@@ -16266,7 +16274,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الحمد)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7706/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/7706/",
+  "takhrij": "(فر) عن عمر."
  },
  {
   "n": 3837,
