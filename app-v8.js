@@ -33,6 +33,9 @@ function hukmHTML(e) {
   if (k === 'unclear') {
     return `<p class="hukm quoted"><span class="hl">حكم منقول لا يُنسب للمناوي</span> ${e.hukm}</p>`;
   }
+  if (k === 'quoted:المطبوع' && e.hukm.indexOf('لم يحكم عليه المصنف') === 0) {
+    return `<p class="hukm none">لم يحكم عليه المصنف في الجامع الصغير</p>`;
+  }
   if (k === 'quoted:المطبوع') {
     return `<p class="hukm quoted"><span class="hl">المطبوع</span> ${e.hukm}</p>`;
   }
