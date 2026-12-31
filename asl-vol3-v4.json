@@ -2983,7 +2983,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أول)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5677/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5677/",
+  "takhrij": "(طب) عن أم الدرداء."
  },
  {
   "n": 2824,
@@ -3009,7 +3010,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أول)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5681/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5681/",
+  "takhrij": "(حم ق ن ه) عن ابن مسعود."
  },
  {
   "n": 2826,
@@ -3332,7 +3334,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ألا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5729/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5729/",
+  "takhrij": "(ابن عساكر) عن أبي هريرة."
  },
  {
   "n": 2850,
@@ -3371,7 +3374,8 @@
   "manawi": "بن جبل قال المنذري: رواته محتج بهم في الصحيح إلا سويد بن عبد العزيز وقال الحافظ العراقي في المغني: سنده جيد وفي أماليه حديث حسن وفيه سويد بن عبد العزيز ضعفه أحمد وابن معين والجمهور ووثقه دحيم والحديث له شواهد اه",
   "matn_short": "(ألا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5735/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5735/",
+  "takhrij": "(هـ) عن معاذ."
  },
  {
   "n": 2853,
@@ -3831,7 +3835,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(ألا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5803/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5803/",
+  "takhrij": "(ت ه ك) عن أبي الدرداء."
  },
  {
   "n": 2887,
@@ -3858,7 +3863,8 @@
   "matn_short": "(إياك)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/5807/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5807/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص117 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5807/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص117 بلا رمز",
+  "takhrij": "(الضياء) عن أنس."
  },
  {
   "n": 2889,
@@ -3870,7 +3876,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(إياك)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5809/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5809/",
+  "takhrij": "(حم) عن أبي الغادية، وأبو نعيم في المعرفة عن حبيب بن الحارث (طب) عن عمة الحائص بن عمرو الطفاوي."
  },
  {
   "n": 2890,
@@ -3930,7 +3937,8 @@
   "matn_short": "(إياك والخمر)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/5819/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5819/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص119 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5819/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص119 بلا رمز",
+  "takhrij": "(هـ) عن خباب."
  },
  {
   "n": 2895,
@@ -3955,7 +3963,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(إياكم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5823/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5823/",
+  "takhrij": "(عبدان في الصحابة) عن بولا."
  },
  {
   "n": 2897,
@@ -4059,7 +4068,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(إياكم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5839/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5839/",
+  "takhrij": "(حم م ن ه) عن أبي قتادة."
  },
  {
   "n": 2905,
