@@ -10,6 +10,17 @@
         .catch(function () {});
     });
   }
+(function () {
+  'use strict';
+
+  // تسجيل الـservice worker
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js', { scope: './', updateViaCache: 'none' })
+        .then(function (reg) { reg.update().catch(function () {}); })
+        .catch(function () {});
+    });
+  }
 
   var installBtn = document.getElementById('btn-install');
   var deferred = null;
@@ -100,4 +111,10 @@
       copyLink();
     });
   }
+
+  /* مفتاح الرموز: يُحمَّل من ملف مستقل */
+  var sc = document.createElement('script');
+  sc.src = 'symbols.js?v=1';
+  sc.async = true;
+  document.body.appendChild(sc);
 })();
