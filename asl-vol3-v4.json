@@ -4293,7 +4293,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(إياكم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5873/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5873/",
+  "takhrij": "لا تخريج في المطبوع."
  },
  {
   "n": 2922,
@@ -5773,7 +5774,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(الأبدال)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6097/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6097/",
+  "takhrij": "لا تخريج في المطبوع."
  },
  {
   "n": 3033,
@@ -22252,7 +22254,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8640/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(الدين)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8640/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8640/",
+  "takhrij": "أبو نعيم في المعرفة عن مالك بن دينار، القضاعي عن معاذ."
  },
  {
   "n": 4304,
@@ -22265,7 +22268,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8642/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(الدين)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8642/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8642/",
+  "takhrij": "(ك) عن ابن عمر."
  },
  {
   "n": 4305,
