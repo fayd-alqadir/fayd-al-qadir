@@ -7220,7 +7220,9 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(بشر)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6322/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6322/",
+  "takhrij": "(د ت) عن بريدة، (هـ ك) عن أنس، وعن سهل بن سعد.",
+  "takhrij_note": "المطبوع فيه «وعن سهل بن سعد» بلا رمز مصدر، والنص الرقمي للكتاب يزيد (م)؛ أثبتُّ ما في المطبوع"
  },
  {
   "n": 3145,
@@ -7404,7 +7406,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "بكروا بالصلاة في يوم الغيم، فإنه من ترك صلاة العصر حبط عمله",
   "matn_source": "المطبوع",
-  "matn_note": "متن كامل من المطبوع ص206"
+  "matn_note": "متن كامل من المطبوع ص206",
+  "takhrij": "(حم هـ حب) عن بريدة."
  },
  {
   "n": 3159,
@@ -7562,7 +7565,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(بين)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6374/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6374/",
+  "takhrij": "(م د ت هـ) عن جابر."
  },
  {
   "n": 3171,
@@ -7674,7 +7678,9 @@
   "manawi": "بضم المهملة وفتح الميم الخثعمية صحابية هاجرت مع زوجها جعفر بن أبي طالب قال البيهقي في الشعب: إسناده ضعيف انتهى وكذا ذكره البغوي والمنذري وصححه الحاكم وليس كما زعم فقد رده الذهبي وقال: سنده مظلم (طب هب عن نعيم) بضم النون ابن حمار قال الذهبي: والصحيح همار غطفاني روى عنه كثير بن مرة حديثا واحدا قال الهيثمي: وفيه طلحة بن زيد الرقي وهو ضعيف.",
   "matn_short": "(بئس)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6392/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6392/",
+  "takhrij": "(ت ك هب) عن أسماء بنت عميس، (طب هب) عن نعيم بن حمار.",
+  "takhrij_note": "التخريج مكمّل من النص الرقمي للكتاب لأن سطر المطبوع مقطوع (المتن طويل والسطر انتهى عند «ونسي الجبار» بلا تخريج)"
  },
  {
   "n": 3180,
@@ -7699,7 +7705,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(بئس)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6396/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6396/",
+  "takhrij": "(عد) عن ابن عباس."
  },
  {
   "n": 3182,
@@ -7799,7 +7806,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(بئس)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6412/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6412/",
+  "takhrij": "(حم ق ت ن) عن ابن مسعود."
  },
  {
   "n": 3190,
@@ -7837,7 +7845,8 @@
   "matn_short": "(البحر)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/6418/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6418/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص215 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6418/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص215 بلا رمز",
+  "takhrij": "أبو مسلم الكجي في سننه، (ك عق) عن يعلى بن أمية."
  },
  {
   "n": 3193,
