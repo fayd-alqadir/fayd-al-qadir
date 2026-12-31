@@ -19645,7 +19645,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(خيركم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8238/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8238/",
+  "takhrij": "ابن عساكر عن علي."
  },
  {
   "n": 4103,
@@ -19845,7 +19846,8 @@
   "manawi": "الأشعري قال المنذري بعد ما عزاه لأحمد والطبراني: إسناده جيد <span data-type=\"title\" id=toc-15>فصل في المحلى بأل من هذا الحرف [أي حرف الخاء]</span>",
   "matn_short": "(خيرت)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8272/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8272/",
+  "takhrij": "(حم) عن ابن عمر (هـ) عن أبي موسى."
  },
  {
   "n": 4120,
@@ -20816,7 +20818,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8422/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(درهم أعطيته في عقل)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8422/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8422/",
+  "takhrij": "(طس) عن أنس."
  },
  {
   "n": 4195,
@@ -21102,7 +21105,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8464/ — راجعت المطبوع ص529 بالعين والنص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة",
   "matn_short": "(دعهن)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8464/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8464/",
+  "takhrij": "مالك (ن ك) عن جابر بن عتيك."
  },
  {
   "n": 4216,
@@ -21129,7 +21133,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8468/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(دعهن)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8468/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8468/",
+  "takhrij": "(حم) عن ابن عباس."
  },
  {
   "n": 4218,
@@ -21264,7 +21269,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(دعوه)",
   "matn_source": "مستخرج من شرح المناوي",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/8488/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/8488/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
+  "takhrij": "(خ ت) عن أبي هريرة."
  },
  {
   "n": 4228,
@@ -21277,7 +21283,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8490/ — راجعت المطبوع ص533 بالعين والنص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة",
   "matn_short": "(دعوه)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8490/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8490/",
+  "takhrij": "الرافعي عن عائشة."
  },
  {
   "n": 4229,
@@ -21298,7 +21305,8 @@
   "sharh": "قاله لما رأى حبشيا يدفن بالمدينة وفي رواية للبزار عن أبي سعيد أن النبي ﷺ مر بالمدينة فرأى جماعة يحفرون قبرا فسأل عنه فقالوا: حبشي قدم فمات فقال: لا إله إلا الله سيق من أرضه وسمائه إلى التربة التي خلق منها وأخرج عبد الرزاق عن ابن عباس يدفن كل إنسان في التربة التي خلق منها وأخرج الدينوري في المجالس عن هلال بن يساف قال: ما من مولود يولد إلا وفي سرته من تربة الأرض التي يموت فيها وأخرج عبد بن حميد عن عطاء أن الملك الموكل بالأرحام ينطلق فيأخذ من تراب المكان الذي يدفن فيه فيذره على النطفة فيخلق من التراب ومن النطفة وذلك قوله تعالى ﴿منها خلقناكم وفيها نعيدكم ومنها نخرجكم تارة أخرى﴾ وأخرج الديلمي عن أنس رفعه \" ما من مولود يولد إلا وفي سرته من تربته التي خلق منها فإذا رد إلى أرذل العمر رد إلى تربته التي خلق منها حتى يدفن فيها \" وأخرج عبد الرزاق عن أبي هريرة \" ما من مولود يولد إلا بعث الله ملكا يأخذ من الأرض ترابا فيجعله على مقطع سرته فكان فيه شفاؤه وكان قبره حيث أخذ التراب منه\n(طب عن ابن عمر) بن الخطاب قال الهيثمي: وفيه عبد الله بن عيسى وهو ضعيف\n⦗٥٣٤⦘",
   "hukm": "لم يحكم عليه المصنف في الجامع الصغير",
   "hukm_kind": "quoted:المطبوع",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/8494/ — راجعت المطبوع ص533 بالعين والنص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/8494/ — راجعت المطبوع ص533 بالعين والنص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة",
+  "takhrij": "(طب) عن ابن عمر."
  },
  {
   "n": 4231,
@@ -21527,7 +21535,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8530/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(الدباء)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8530/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8530/",
+  "takhrij": "(فر) عن أنس."
  },
  {
   "n": 4249,
@@ -21540,7 +21549,9 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8532/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(الدجال)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8532/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8532/",
+  "takhrij": "(تخ) عن أبي",
+  "takhrij_note": "اسم الصحابي مقطوع في المطبوع ص٥٣٧ بعد «أبي»، والنص الرقمي يقرأ كذلك «(تخ) عن أبي»، وفي شرح المناوي ما يفيد أنه ابن عباس («عينه ابن عباس» فيه إسماعيل الشامي)."
  },
  {
   "n": 4250,
@@ -21553,7 +21564,8 @@
   "hukm_source": "https://www.islamweb.net/ar/library/content/304/8534/ — طابقت المتن والتخريج في النص الرقمي لفيض القدير، والرمز مثبت هناك",
   "matn_short": "(الدجال)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8534/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/8534/",
+  "takhrij": "(م) عن أنس."
  },
  {
   "n": 4251,
