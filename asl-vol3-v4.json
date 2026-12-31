@@ -2000,7 +2000,8 @@
   "hukm": "«رمز المصنف لحسنه» — أي حكم السيوطي في الجامع الصغير: حسن",
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أنكحوا)",
-  "matn_source": "مستخرج من شرح المناوي"
+  "matn_source": "مستخرج من شرح المناوي",
+  "takhrij": "(هـ) عن أبي هريرة."
  },
  {
   "n": 2749,
@@ -2102,7 +2103,8 @@
   "matn_short": "(أنهر)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/5543/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5543/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص63 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5543/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص63 بلا رمز",
+  "takhrij": "(ن) عن عدي بن حاتم."
  },
  {
   "n": 2757,
@@ -2143,7 +2145,8 @@
   "matn_short": "(اهتبلوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/5549/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5549/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص64 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5549/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص64 بلا رمز",
+  "takhrij": "(أبو بكر المروزي في كتاب المروءة) عن عمر."
  },
  {
   "n": 2760,
@@ -2350,20 +2353,23 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أوتروا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5581/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5581/",
+  "takhrij": "(حم م ت ه) عن أبي سعيد."
  },
  {
   "n": 2776,
   "vol": 3,
   "page": 69,
-  "matn": "أوتيت مفاتيح كل شيء؛ إلا الخمس: ', WIDTH, 280, TITLE, 'تفسير الآية', SHADOW, false, FADEIN, 600, FADEOUT, 600, STICKY, 1, CLOSEBTN, true, CLICKCLOSE, true)",
+  "matn": "أوتيت مفاتيح كل شيء؛ إلا الخمس: إن الله عنده علم الساعة",
   "sharh": "بالبناء للمجهول (مفاتيح) وفي رواية مفاتح (كل شيء إلا الخمس) المذكورة في قوله تعالى (﴿إن الله عنده علم الساعة﴾ الآية) بكمالها ومنه أخذ أنه ينبغي للمفتي والعالم إذا سئل عن ما لم يعلم أن يقول لا أعلم ولا ينقصه ذلك بل هو آية ورعه وتقواه ووفور علمه ومن ثم قال علي كرم الله وجهه: وأبرد ما علي كبدي إذا سئلت عما لا أعلم أن أقول لا أعلم\n(طب عن ابن عمر) بن الخطاب",
   "hukm": "لم يحكم عليه المصنف في الجامع الصغير",
   "hukm_kind": "quoted:المطبوع",
   "matn_short": "(أوتيت)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/5583/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5583/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص69 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5583/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص69 بلا رمز",
+  "takhrij": "(طب) عن ابن عمر.",
+  "matn_note": "المتن أُصلح من المطبوع ص69؛ كان فيه خردة تقنية بعد «إلا الخمس»"
  },
  {
   "n": 2777,
@@ -2400,7 +2406,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أوجب)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5589/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5589/",
+  "takhrij": "(د) عن أبي زهير النميري."
  },
  {
   "n": 2780,
@@ -2480,7 +2487,8 @@
   "matn_short": "(أوشك)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/5601/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5601/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص73 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/5601/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص73 بلا رمز",
+  "takhrij": "(ابن عساكر) عن علي."
  },
  {
   "n": 2786,
@@ -2652,7 +2660,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أوفوا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5627/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5627/",
+  "takhrij": "(حم ت) عن ابن عمرو."
  },
  {
   "n": 2799,
@@ -2677,7 +2686,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(أولم)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5631/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/5631/",
+  "takhrij": "(مالك حم ق ت) عن أنس (خ) عن عبد الرحمن بن عوف."
  },
  {
   "n": 2801,
