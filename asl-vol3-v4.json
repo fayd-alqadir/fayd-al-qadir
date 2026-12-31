@@ -8086,7 +8086,8 @@
   "manawi": "بضم الميم وسكون الكاف وفتح الراء الأسلمي له صحبة ورواية وهو أحد من دفن عثمان ليلا وعاش إلى أول خلافة معاوية قال الهيثمي: فيه إبراهيم بن عبد الله بن خالد المصيصي وهو مترو.",
   "matn_short": "(البضع)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6454/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6454/",
+  "takhrij": "(طب) وابن مردويه عن دينار بن مكرم."
  },
  {
   "n": 3211,
@@ -8098,7 +8099,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(البطن)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6456/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6456/",
+  "takhrij": "(طس) عن أبي هريرة."
  },
  {
   "n": 3212,
@@ -8117,7 +8119,8 @@
   "matn_short": "(البطيخ)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
   "matn_ref": "https://www.islamweb.net/ar/library/content/304/6458/",
-  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6458/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص221 بلا رمز"
+  "hukm_source": "https://www.islamweb.net/ar/library/content/304/6458/ — راجع النص الرقمي: الرمز غائب في الأصل لا مقصوص من الطبعة، والمطبوع ص221 بلا رمز",
+  "takhrij": "ابن عساكر عن بعض عمات النبي صلى الله عليه وسلم."
  },
  {
   "n": 3213,
@@ -8129,7 +8132,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(البغايا)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6460/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6460/",
+  "takhrij": "(ت) عن ابن عباس."
  },
  {
   "n": 3214,
@@ -8141,7 +8145,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(البقرة)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6462/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6462/",
+  "takhrij": "(حم د) عن جابر."
  },
  {
   "n": 3215,
@@ -8166,7 +8171,8 @@
   "hukm_kind": "quoted:السيوطي (رمز المصنف)",
   "matn_short": "(البكاء)",
   "matn_source": "الجامع الصغير كما في النص الرقمي لفيض القدير",
-  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6466/"
+  "matn_ref": "https://www.islamweb.net/ar/library/content/304/6466/",
+  "takhrij": "ابن سعد عن بكير بن عبد الله بن الأشج مرسلا."
  },
  {
   "n": 3217,
